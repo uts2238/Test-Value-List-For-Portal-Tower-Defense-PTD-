@@ -896,6 +896,24 @@ nav{align-items:center;gap:14px}
 .card.unit-card{cursor:pointer;position:relative}
 .card.unit-card:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 body.reduce-motion .card.unit-selected{transform:none}
+  /* Restore visible Normal / Signed selection */
+.v.active{
+  background:var(--accent-strong)!important;
+  border-color:var(--accent-strong)!important;
+  color:#fff!important;
+  box-shadow:0 0 0 2px color-mix(in srgb,var(--accent) 35%,transparent)!important;
+}
+
+.v:not(.active){
+  background:var(--surface-2);
+  border:1px solid var(--line);
+  color:var(--muted);
+}
+
+.v:not(.active):hover{
+  border-color:var(--accent);
+  color:var(--text);
+}
 \n</style></head><body>
 <nav>
   <div class="brand-lockup">
