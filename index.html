@@ -1196,7 +1196,10 @@ function render(){
   $('itemGrid').hidden=visibleItems.length===0;
   visibleItems.forEach(x=>{
     const c=document.createElement('div');
-    c.className='card';
+c.className='card unit-card';
+c.tabIndex=0;
+c.setAttribute('role','button');
+c.setAttribute('aria-pressed','false');
     c.innerHTML=`
       <img src="${imgSrc(x)}" alt="${x.name}">
       <b>${x.name}</b><span class="rarity">${x.rarity || 'Unspecified'}</span>
