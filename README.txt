@@ -9,11 +9,6 @@ CONTENTS
 - assets/placeholder.svg: fallback unit/item image
 - assets/portal-logo-fallback.svg: text-based fallback if the remote logo cannot load
 
-OPENING THE SITE
-1. Extract the ZIP to a folder.
-2. Open index.html in your browser.
-3. Keep the config and assets folders next to index.html.
-
 EDITING THE SITE
 - Change branding, the logo URL, currency name, tagline, or default theme in config/site.js.
 - Add/rename units and update values in config/units.js.
@@ -39,10 +34,3 @@ ITEM FIELDS
 IMPORTANT LOGO NOTE
 The logo is configured to the Discord image URL you provided. Discord attachment URLs with signed query parameters can expire. If it stops loading, save/re-upload that logo into assets/portal-logo.webp and change logoUrl in config/site.js to "assets/portal-logo.webp". The local fallback logo will display if the external image is unavailable.
 
-CURRENT ROSTER
-- 10 units, Normal and Signed variants only.
-- All Normal and Signed values start as O/C.
-- Items list is empty until you add entries.
-- The corrected in-game labels included are Soldier Morty, Angry Jerry, King, UFO, G-Man, and Heavy Morty. The other four starter labels remain editable in config/units.js.
-
-The site is designed to work locally from the extracted folder.
